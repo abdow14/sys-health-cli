@@ -1,2 +1,8 @@
 # sys-health-cli
-Lightweight CLI tool for quick Linux system health and resource diagnostics.
+
+A lightweight, zero-dependency Python CLI tool for quick system health checks (CPU, memory, disk usage, and uptime).
+
+## Usage
+
+```bash
+python3 healthcheck.py
